@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://csnnugue2jnyl"]
+
+[ext_resource type="Script" uid="uid://lyvabks66myx" path="res://menu_principal.gd" id="1_bj1uy"]
+[ext_resource type="Texture2D" uid="uid://dfbn5hc34h2bp" path="res://assets/_PNG/b1/background.png" id="2_gmcsc"]
+[ext_resource type="FontFile" uid="uid://qjogevqwg3gx" path="res://assets/Press_Start_2P/Permanent_Marker/gameria/GAMERIA.ttf" id="3_fa1tu"]
+[ext_resource type="FontFile" uid="uid://cn84g53k0wcwp" path="res://assets/Press_Start_2P/PressStart2P-Regular.ttf" id="3_ul6ys"]
+[ext_resource type="FontFile" uid="uid://b63v8wlyjtcwl" path="res://assets/gameria/GAMERIA.ttf" id="4_a6518"]
+
+[node name="MainMenu" type="Control" unique_id=1450493052]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bj1uy")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=277344295]
+custom_minimum_size = Vector2(20, 60)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.032118056
+anchor_top = 0.080000006
+anchor_right = 0.717
+anchor_bottom = 0.762
+offset_top = -68.840004
+offset_right = 1057.016
+offset_bottom = 569.224
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_gmcsc")
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="BackGround" type="Sprite2D" parent="TextureRect" unique_id=160360172]
+position = Vector2(612.5, 340.99997)
+scale = Vector2(0.60260415, 0.60555553)
+texture = ExtResource("2_gmcsc")
+
+[node name="MadeBy" type="BoxContainer" parent="." unique_id=265888392]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.27864584
+anchor_top = 0.875
+anchor_right = 0.7213542
+anchor_bottom = 1.0123457
+grow_horizontal = 2
+grow_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="PlaceHolder" type="Label" parent="MadeBy" unique_id=1134721995]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+theme_override_fonts/font = ExtResource("3_fa1tu")
+theme_override_font_sizes/font_size = 35
+text = "Feito por 
+"
+
+[node name="Us Sen Cabessa" type="Label" parent="MadeBy" unique_id=1893201529]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.75686276, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_a6518")
+theme_override_font_sizes/font_size = 46
+text = "Us Sen Cabessa"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=888665261]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.155
+anchor_top = 0.19900002
+anchor_right = 0.155
+anchor_bottom = 0.19900002
+offset_left = -79.56
+offset_top = 8.047989
+offset_right = 391.44
+offset_bottom = 148.04799
+scale = Vector2(2, 2)
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1502768519]
+modulate = Color(1, 1, 0, 1)
+self_modulate = Color(0.89760053, 0.8921384, 0.22032225, 1)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 7
+theme_override_fonts/font = ExtResource("3_ul6ys")
+theme_override_font_sizes/font_size = 36
+text = "Cactus Boxing"
+
+[node name="Jogar" type="Button" parent="VBoxContainer" unique_id=1038884793]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ul6ys")
+theme_override_font_sizes/font_size = 13
+text = "JOGAR"
+
+[node name="Opcoes" type="Button" parent="VBoxContainer" unique_id=406574336]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ul6ys")
+theme_override_font_sizes/font_size = 13
+text = "OPÇÕES"
+
+[node name="Sair" type="Button" parent="VBoxContainer" unique_id=272696780]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ul6ys")
+theme_override_font_sizes/font_size = 13
+text = "SAIR"

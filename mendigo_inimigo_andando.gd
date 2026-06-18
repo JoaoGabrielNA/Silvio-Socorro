@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-var velocidade = 90.0
+var velocidade = 150.0
 var gravidade = 980.0
 var dano = 1
 var player = null
@@ -9,7 +9,7 @@ var esta_atacando = false
 var distancia_ataque = 30
 
 # --- Vida ---
-var vida = 2  # <-- NOVO
+var vida = 10  # <-- NOVO
 
 # --- Patrulha ---
 var direcao = -1

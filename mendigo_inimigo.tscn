@@ -59,7 +59,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_73cdq"]
-size = Vector2(104, 184)
+size = Vector2(425, 172)
 
 [node name="Mendigo_Inimigo" type="CharacterBody2D" unique_id=1389955987]
 collision_layer = 2

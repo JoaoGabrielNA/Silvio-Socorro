@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="ProjetoPrimeiroBim"
-run/main_scene="uid://d2m7khdew7wfj"
+run/main_scene="uid://csnnugue2jnyl"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 

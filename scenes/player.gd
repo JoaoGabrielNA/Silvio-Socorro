@@ -4,7 +4,7 @@ const VELOCIDADE = 300.0
 const FORCA_PULO = -640.0
 const GRAVIDADE = 980.0
 
-var vida = 3
+var vida = 6
 var pode_receber_dano = true
 var esta_atacando = false
 
@@ -70,4 +70,6 @@ func receber_dano(dano):
 
 func morrer():
 	print("morreu!")
-	get_tree().call_deferred("reload_current_scene")
+
+	get_parent().get_node("Hud/DeathScreen").visible = true
+	get_tree().paused = true
